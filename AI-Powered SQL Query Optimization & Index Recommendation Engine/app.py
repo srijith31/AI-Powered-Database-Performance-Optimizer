@@ -1,6 +1,6 @@
 """
 app.py
-AI-Powered SQL Query Optimization & Index Recommendation Engine
+AI-Powered-SQL-Optimizer
 Main Streamlit Dashboard
 """
 
